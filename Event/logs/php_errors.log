@@ -1,0 +1,4 @@
+[15-Dec-2025 18:36:06 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\Event\api\events.php:156
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Event\api\events.php on line 156

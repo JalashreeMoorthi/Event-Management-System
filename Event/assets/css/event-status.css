@@ -1,0 +1,58 @@
+/* Event Status Badges */
+.event-status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+/* Status-specific colors */
+.event-status.published {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.event-status.ongoing {
+    background-color: #198754;
+    color: white;
+    animation: pulse 2s infinite;
+}
+
+.event-status.completed {
+    background-color: #6c757d;
+    color: white;
+}
+
+.event-status.draft {
+    background-color: #6c757d;
+    color: white;
+    opacity: 0.7;
+}
+
+.event-status.cancelled {
+    background-color: #dc3545;
+    color: white;
+    text-decoration: line-through;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(25, 135, 84, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 0.5rem rgba(25, 135, 84, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(25, 135, 84, 0);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .event-status {
+        font-size: 0.65rem;
+        padding: 0.2rem 0.6rem;
+    }
+}
